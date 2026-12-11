@@ -52,6 +52,12 @@ Run Forge in interactive mode via npx
 npx forgecode@latest
 ```
 
+Or install with the install script:
+
+```bash
+curl -fsSL https://install.antinomy.ai | sh
+```
+
 That's it! Forge is now ready to assist you with your development tasks.
 
 ## Usage Examples
@@ -455,7 +461,7 @@ MCP tools can be used as part of multi-agent workflows, allowing specialized age
 
 ## Documentation
 
-For comprehensive documentation on all features and capabilities, please visit the [documentation site](https://forgecode.dev/docs).
+For comprehensive documentation on all features and capabilities, please visit the [documentation site](https://antinomy.ai/docs).
 
 ---
 
